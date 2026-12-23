@@ -1,0 +1,41 @@
+[[main]]
+  name = "Hjem"
+  pageRef = "/"
+  weight = 10
+[[main]]
+  name = "Om Bjellandparken"
+  pageRef = "om"
+  weight = 20
+[[main]]
+  name = "Historie"
+  pageRef = "historie"
+  weight = 25
+[[main]]
+  name = "Besøk"
+  pageRef = "besok"
+  weight = 30
+[[main]]
+  name = "Nyheter"
+  pageRef = "nyheter"
+  weight = 40
+[[main]]
+  name = "Galleri"
+  pageRef = "galleri"
+  weight = 45
+[[main]]
+  name = "Kontakt"
+  pageRef = "kontakt"
+  weight = 50
+[[main]]
+  identifier = "facebook"
+  pre = "facebook"
+  url = "https://www.facebook.com/Bjellandparken"
+  weight = 100
+[[footer]]
+  name = "Facebook"
+  url = "https://www.facebook.com/Bjellandparken"
+  weight = 10
+[[footer]]
+  name = "Kontakt"
+  pageRef = "kontakt"
+  weight = 20

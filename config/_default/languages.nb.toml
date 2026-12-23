@@ -1,0 +1,19 @@
+locale = "nb"
+label = "Norsk"
+weight = 1
+title = "Bjellandparken på Kvitsøy"
+[params]
+  displayName = "Norsk"
+  isoCode = "nb"
+  rtl = false
+  dateFormat = "2. January 2006"
+  description = "Hummerpark i Kvitsøy kommune fra 1902. Lagret opp til 35.000 hummere for videresalg og eksport."
+[params.author]
+  name = "Bjellandparken"
+  email = "omeldahl@gmail.com"
+  headline = "Hummerpark på Risøya, Kvitsøy — fra 1902"
+  bio = "Hummerpark i Kvitsøy kommune fra 1902. Lagret opp til 35.000 hummere for videresalg og eksport. Restaureringen er støttet av Rogaland Fylkeskommune og Kulturminnefondet."
+  links = [
+    { facebook = "https://www.facebook.com/Bjellandparken" },
+    { email = "mailto:omeldahl@gmail.com" },
+  ]

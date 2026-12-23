@@ -1,0 +1,53 @@
+# Decap CMS — Bjellandparken
+# Backend: git-gateway krever Netlify Identity + Git Gateway aktivert på Netlify.
+# Alternativ: bytt til backend: { name: github, repo: BRUKER/bjellandparken, branch: main }
+backend:
+  name: git-gateway
+  branch: main
+media_folder: "static/images"
+public_folder: "/images"
+locale: "nb"
+collections:
+  - name: "nyheter"
+    label: "Nyheter"
+    folder: "content/nyheter"
+    create: true
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    fields:
+      - { label: "Tittel", name: "title", widget: "string" }
+      - { label: "Dato", name: "date", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false }
+      - { label: "Ingress/beskrivelse", name: "description", widget: "text", required: false }
+      - { label: "Bilde", name: "image", widget: "image", required: false }
+      - { label: "Merkelapper", name: "tags", widget: "list", required: false }
+      - { label: "Tekst", name: "body", widget: "markdown" }
+  - name: "sider"
+    label: "Sider"
+    files:
+      - label: "Forside"
+        name: "forside"
+        file: "content/_index.md"
+        fields:
+          - { label: "Tittel", name: "title", widget: "string" }
+          - { label: "Beskrivelse", name: "description", widget: "text", required: false }
+          - { label: "Tekst", name: "body", widget: "markdown" }
+      - label: "Om Bjellandparken"
+        name: "om"
+        file: "content/om.md"
+        fields:
+          - { label: "Tittel", name: "title", widget: "string" }
+          - { label: "Beskrivelse", name: "description", widget: "text", required: false }
+          - { label: "Tekst", name: "body", widget: "markdown" }
+      - label: "Besøk"
+        name: "besok"
+        file: "content/besok.md"
+        fields:
+          - { label: "Tittel", name: "title", widget: "string" }
+          - { label: "Beskrivelse", name: "description", widget: "text", required: false }
+          - { label: "Tekst", name: "body", widget: "markdown" }
+      - label: "Kontakt"
+        name: "kontakt"
+        file: "content/kontakt.md"
+        fields:
+          - { label: "Tittel", name: "title", widget: "string" }
+          - { label: "Beskrivelse", name: "description", widget: "text", required: false }
+          - { label: "Tekst", name: "body", widget: "markdown" }

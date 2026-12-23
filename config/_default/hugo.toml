@@ -1,0 +1,17 @@
+theme = "blowfish"
+baseURL = "https://bjellandparken.example.no/" # TODO: bytt til ekte domene ved publisering
+defaultContentLanguage = "nb"
+enableRobotsTXT = true
+summaryLength = 30
+buildDrafts = false
+buildFuture = false
+enableEmoji = true
+[pagination]
+  pagerSize = 10
+[imaging]
+  anchor = 'Center'
+[taxonomies]
+  tag = "tags"
+  category = "categories"
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
