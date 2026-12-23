@@ -1,5 +1,5 @@
 theme = "blowfish"
-baseURL = "https://bjellandparken.example.no/" # TODO: bytt til ekte domene ved publisering
+baseURL = "https://bjellandparken.netlify.app/" # TODO: bytt til ekte domene ved publisering
 defaultContentLanguage = "nb"
 enableRobotsTXT = true
 summaryLength = 30
