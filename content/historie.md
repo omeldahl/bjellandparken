@@ -29,9 +29,15 @@ Stavanger Aftenblad skrev 28. april 1902 om anlegget under bygging:
 
 Tanken var å lagre hummer mens den var billig på markedet, og selge den når prisen var bedre. Christian Bjelland var en forgjenger i bruken av bølgeblikk som taktekking, i en tid da teglpanner var det rådende materialet. Taket ble tidlig malt hvitt for å begrense oppvarming av takflaten — og dermed av vannet. Murene er oppført i hugde steinblokker, angivelig fra et brudd i Lysefjorden.
 
+Bjellandparken var ikke den eneste parken som ble bygget dette året. I oktober 1902 meldte Stavanger Aftenblad fra Hvidingsø at eksportfirmaene Bjelland & Co og Groom & Søn hadde hver sin hummerpark under bygging: Bjellands var allerede ferdig, mens det på Grooms ble jobbet «så langt dagslyset rekker». Avisens utsendte var imponert over størrelsen og kostnadene — «Man undrer seg ikke lenger så meget over at en sådan hummerpark koster en 12–16 tusen kroner» — og beskrev synet av den nye parken slik:
+
+> «Når man får øye på Bjellands park ser den ut som en forulykket reperbane som er funnet i jorden så man bare ser taket og en halv alen vegg. Hvidingsø har i ethvert fall fått en attraksjon og uværskikkere en ny gjenstand å holde øye med når store hvidingsøstormer utover høsten begynner å reise havet i all sin velde omkring øyene og innimellom sundene … Den som lever får se.»
+
 ## De første årene i drift
 
-Parken ble tatt i bruk for alvor mot slutten av 1902. Stavanger Aftenblad meldte 22. desember 1902 at «omkring 6000 af de efterstræbte dyr» befant seg innenfor de massive veggene og syntes å trives godt. I mars 1903 kunne avisen fortelle at i alt 7.000 hummer hadde vært anbragt i parken det første året, og at hummerne hadde greid innesperringen godt.
+Parken ble tatt i bruk for alvor mot slutten av 1902. Stavanger Aftenblad meldte 22. desember 1902 at «omkring 6000 af de efterstræbte dyr» befant seg innenfor de massive veggene og syntes å trives godt. I mars 1903 kunne avisen fortelle at i alt 7.000 hummer hadde vært anbragt i parken det første året, og at hummerne hadde greid innesperringen godt. Groom & Søns park ble ferdig ved juletider 1902, og der hadde 1.000 hummer vært oppbevart den første sesongen.
+
+Parkene vakte oppsikt langt utover Kvitsøy. Stavanger Aftenblad fulgte dem tett i de første årene, med reportasjer som «Brev fra Hvidingsø» (oktober 1902), og senere blant annet en IOGT-aftentur til Hvidingsø i 1905, en reiseskildring fra Kvitsøy i 1910 og «Vi ror i et akvarium» i 1933.
 
 {{< figure src="images/historie/bjellandparken-stop.jpg" alt="Arbeidere blander betong ved Bjellandparken" caption="Reparasjoner på Bjellandparken: her blandes betong, sannsynligvis for å styrke steinmurene. Bølgeblikktaket og pakkhuset i bakgrunnen." >}}
 
@@ -68,7 +74,7 @@ Les mer under [Nyheter](/nyheter/) og [Om Bjellandparken](/om/).
 - **1880-årene** — Chr. Bjelland & Co i Stavanger begynner med hummereksport.
 - **1892** — Toskaparken, den åpne parken, ferdigstilles.
 - **1902** — Bjellandparken ferdigstilles, med plass til omtrent 35.000 hummer. Første sesong lagres rundt 7.000 hummer.
-- **1903** — Groomparken ferdigstilles.
+- **Julen 1902** — Groomparken ferdigstilles; 1.000 hummer oppbevares der første sesong.
 - **1924** — Auksjonssalg av hummer starter i Ydstebøhamn.
 - **1931** — Ydstebøparken bygges av brødrene Lauritz og Erling Ydstebø.
 - **1947** — Haalandparken bygges.
@@ -78,9 +84,23 @@ Les mer under [Nyheter](/nyheter/) og [Om Bjellandparken](/om/).
 - **2021–22** — Akutt sikring redder parken fra sammenrasing.
 - **2024–2026** — Antikvarisk restaurering av Engøyholmen Kystkultursenter; nytt sutak fullført 2025, nye takplater i 2026.
 
+## Bjellandparken i media
+
+- NRK Rogaland, mai 2024: [TV-reportasje om restaureringen](https://tv.nrk.no/se?v=DKRO98050224&t=40s)
+- NRK Rogaland, 13. juni 2024: [«Gjenreiser gammal stordom: Her kan 35.000 humrar leve»](https://www.nrk.no/rogaland/gjenreiser-gammal-stordom_-her-kan-35.000-humrar-leve-1.16863840)
+- Bygdebladet, 4. juli 2022: [«Fikk stort tilskudd fra Kulturminnefondet: Dette er et spesielt kulturminne, og ganske sjeldent»](https://www.bygdebladet.no/fikk-stort-tilskudd-fra-kulturminnefondet-dette-er-et-spesielt-kulturminne-og-ganske-sjeldent/s/5-100-373328)
+- Kulturminnefondet, 2022: [«Redder særegen kystkultur»](https://kulturminnefondet.no/redder-saeregen-kystkultur/)
+- NRK Rogaland: [reportasje om hummerparkene](https://tv.nrk.no/se?v=DKRO98062022&t=582s)
+- Stavanger Aftenblad, oktober 2021: [«Kvitsøy: Møt Pallesen, Slogen og bli med på hummerhotell»](https://www.aftenbladet.no/magasin/i/28mkr4/kvitsoey-moet-pallesen-slogen-og-bli-med-paa-hummerhotell)
+- Stavanger Aftenblad, juli 2022: [«Smått og godt på Kvitsøy»](https://www.aftenbladet.no/forbruker/i/47yvw6/smaatt-og-godt-paa-kvitsoey)
+- Stavanger Aftenblad, desember 2022, Reisepanelet «Ti steder å oppleve i 2023»: «Sjekk Bjellandparken, et gammelt anlegg for hummer fra 1902, eller besøk steinkorset på Krossøy.»
+
+Bilder fra Bjellandparken er til fri bruk i forbindelse med prosjektet eller fremme av reiseliv på Kvitsøy, med kreditering «Ole Meldahl/Bjellandparken»: [bildegalleri](https://adobe.ly/311s5R6).
+
 ## Kilder
 
 - «Hummerparkene på Kvitsøy. Dokumentasjon» — Arkitektkontoret Schjelderup & Gram as, utarbeidet for Kvitsøy kommune, november 2022 (teknisk-historisk dokumentasjon, inkludert sitater fra Stavanger Aftenblad 1902–1903).
 - Kulturarv i Rogaland fylkeskommune, «Luke 11 – Hummerparkene på Kvitsøy» (delt på Bjellandparkens Facebook-side, desember 2025).
 - Historiske bilder fra Bjellandparkens arkiv (flyfoto 1954, «Norges Bebyggelse» 1958, havnebeskrivelse for Hvidingsøene).
 - Bjellandparken på Kvitsøy på [Facebook](https://www.facebook.com/Bjellandparken) for restaureringen 2024–2026.
+- «De første årene» og «Diverse linker og bilder» — Bjellandparkens eget arkivmateriale, med utklipp og sammendrag fra Stavanger Aftenblad 1902–1933 og medieomtaler 2021–2024.
