@@ -60,7 +60,7 @@ Ved kartleggingen i 1994 var Bjellandparken allerede ute av bruk, men ble vurder
 
 ## Redning og restaurering
 
-I oktober 2021 var det åpenbart at Bjellandparken var i ferd med å falle helt sammen — sperrene hadde bruddskader, og parken ville med stor sannsynlighet ikke tåle enda en storm. Eieren og Engøyholmen Kystkultursenter iverksatte akutte sikringstiltak ved årsskiftet 2021–22, der halvparten av sperreparene ble understøttet med søyler ned til bassengets bunn. Reparasjonene ble fullført like før en kraftig storm i januar 2022, og har med stor sannsynlighet reddet parken.
+I oktober 2021 var det åpenbart at Bjellandparken var i ferd med å falle helt sammen — sperrene hadde bruddskader, og parken ville med stor sannsynlighet ikke tåle enda en storm. Eieren og [Engøyholmen Kystkultursenter](https://www.engoyholmen.no/) iverksatte akutte sikringstiltak ved årsskiftet 2021–22, der halvparten av sperreparene ble understøttet med søyler ned til bassengets bunn. Reparasjonene ble fullført like før en kraftig storm i januar 2022, og har med stor sannsynlighet reddet parken.
 
 Siden 2024 har Engøyholmen Kystkultursenter restaurert parken seksjon for seksjon: taket tas ned og settes opp igjen etter gamle metoder, med gjenbruk av materialer der det er mulig. Høsten 2025 var sutaket fullført, og i 2026 dekkes det med nye plater i tråd med de gamle engelske platene som ble funnet under de nyere korrugerte aluminiumsplatene. Restaureringen er støttet av Rogaland Fylkeskommune og Kulturminnefondet, og parken skal vare de neste 120 årene — og vel så det.
 

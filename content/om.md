@@ -13,7 +13,7 @@ Kvitsøy har en lang historie med hummerparker — anlegg der levende hummer ble
 
 ## Restaurering
 
-Anlegget restaureres nå, blant annet med arbeid utført av **Engøyholmen Kystkultursenter**. Arbeidet omfatter blant annet takene på byggene — til sammen rundt 1.000 m² tak — og gjenbruk av materialer der det er mulig.
+Anlegget restaureres nå, blant annet med arbeid utført av **[Engøyholmen Kystkultursenter](https://www.engoyholmen.no/)**. Arbeidet omfatter blant annet takene på byggene — til sammen rundt 1.000 m² tak — og gjenbruk av materialer der det er mulig.
 
 Restaureringen er støttet av:
 
