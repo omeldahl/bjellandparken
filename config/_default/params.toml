@@ -16,7 +16,8 @@ defaultFeaturedImage = "images/hummerparken-02.jpg"
   showAppearanceSwitcher = true
   showScrollToTop = true
 [homepage]
-  layout = "hero"
+  layout = "background"
+  layoutBackgroundBlur = false
   homepageImage = "images/hummerparken-02.jpg"
   showRecent = true
   showRecentItems = 6
