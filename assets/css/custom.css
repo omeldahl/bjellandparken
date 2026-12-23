@@ -5,3 +5,14 @@
    so the hero picture is more visible. */
 #background-image + div { opacity: .12 !important; }
 #background-image + div + div { opacity: 0 !important; }
+
+/* White main text over the homepage hero photo. */
+article:has(#background-image) h1,
+article:has(#background-image) h2,
+article:has(#background-image) section.prose,
+article:has(#background-image) section.prose p,
+article:has(#background-image) section.prose strong,
+article:has(#background-image) section.prose a {
+  color: #fff !important;
+  text-shadow: 0 1px 8px rgba(0,0,0,.55);
+}
