@@ -3,5 +3,5 @@
 
 /* Homepage background photo: reduce the theme's white gradient wash
    so the hero picture is more visible. */
-#background-image + div { opacity: .35 !important; }
-#background-image + div + div { opacity: .15 !important; }
+#background-image + div { opacity: .12 !important; }
+#background-image + div + div { opacity: 0 !important; }
