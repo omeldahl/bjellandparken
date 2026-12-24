@@ -21,6 +21,10 @@ Sikringen ga tid: tid til å dokumentere anlegget, samle støtte og planlegge en
 
 <div class="timeline">
   <div class="timeline-item">
+    <div class="timeline-date">Juni–november 2021</div>
+    <div class="timeline-body"><strong>Prosjektet starter.</strong> Forhåndskonferanse i juni, prosjektoppstart i august og første søknader i november 2021.</div>
+  </div>
+  <div class="timeline-item">
     <div class="timeline-date">Oktober 2021</div>
     <div class="timeline-body"><strong>Parken står i fare for å rase sammen.</strong> Sperrene har bruddskader, og Bjellandparken vil trolig ikke tåle enda en storm.</div>
   </div>
@@ -29,16 +33,20 @@ Sikringen ga tid: tid til å dokumentere anlegget, samle støtte og planlegge en
     <div class="timeline-body"><strong>Den første, akutte sikringen.</strong> Eieren og Engøyholmen Kystkultursenter understøtter halvparten av sperreparene med søyler ned til bassengets bunn.</div>
   </div>
   <div class="timeline-item">
-    <div class="timeline-date">Januar 2022</div>
-    <div class="timeline-body"><strong>Sikringen fullføres — rett før stormen.</strong> Reparasjonene er ferdige like før en kraftig storm, og har med stor sannsynlighet reddet parken.</div>
+    <div class="timeline-date">Januar–februar 2022</div>
+    <div class="timeline-body"><strong>Sikringen fullføres — rett før stormen.</strong> Reparasjonene er ferdige like før en kraftig storm i januar, og har med stor sannsynlighet reddet parken. I februar er den midlertidige sikringen av taket på plass.</div>
   </div>
   <div class="timeline-item">
     <div class="timeline-date">2022</div>
-    <div class="timeline-body"><strong>Støtte og dokumentasjon.</strong> Kulturminnefondet gir et stort tilskudd til det sjeldne kulturminnet, Kvitsøy kommune arrangerer samling om Bjellandparkens historie og fremtid, og Arkitektkontoret Schjelderup &amp; Gram utarbeider teknisk-historisk dokumentasjon av hummerparkene på Kvitsøy for kommunen (november 2022).</div>
+    <div class="timeline-body"><strong>Støtte og dokumentasjon.</strong> Mulighetsstudie og teknisk/historisk dokumentasjon i april, arrangement for presentasjon av prosjektet i mai. Kulturminnefondet gir et stort tilskudd til det sjeldne kulturminnet, Kvitsøy kommune arrangerer samling om Bjellandparkens historie og fremtid, og Arkitektkontoret Schjelderup &amp; Gram utarbeider teknisk-historisk dokumentasjon av hummerparkene på Kvitsøy for kommunen (november 2022). Totale tildelinger i 2022: kr 1 431 667.</div>
   </div>
   <div class="timeline-item">
     <div class="timeline-date">2023</div>
-    <div class="timeline-body"><strong>Forankring.</strong> Riksantikvarens nye kyststrategi nevner hummerparker generelt og Bjellandparken spesielt.</div>
+    <div class="timeline-body"><strong>Forankring og tillatelser.</strong> Riksantikvarens nye kyststrategi nevner hummerparker generelt og Bjellandparken spesielt. Byggetillatelse innvilges i april, i oktober tas materialer ut og arbeidsplassen tilrettelegges, og reguleringsplanen førstegangsbehandles i kommunen i november.</div>
+  </div>
+  <div class="timeline-item">
+    <div class="timeline-date">Januar–mars 2024</div>
+    <div class="timeline-body"><strong>Oppstart restaurering.</strong> Folkemøte om reguleringsplanen i januar, og restaureringen starter i mars 2024.</div>
   </div>
   <div class="timeline-item">
     <div class="timeline-date">April 2024</div>
@@ -57,12 +65,16 @@ Sikringen ga tid: tid til å dokumentere anlegget, samle støtte og planlegge en
     <div class="timeline-body"><strong>Tusenvis av løpemeter sutaksbord leveres sjøveien.</strong> Kvitsøy Sjøtjenester AS sin skute <em>Rasmus</em>, med stor dekksplass og god krane, får bordene på plass uten kai, mellom bergnabber og gamle tak. Sutak kommer på plass i den ene enden, mens det rives i den andre.</div>
   </div>
   <div class="timeline-item">
+    <div class="timeline-date">Oktober 2024</div>
+    <div class="timeline-body"><strong>Nye sperr på plass.</strong> Riving og oppsetting av nye sperr fullføres.</div>
+  </div>
+  <div class="timeline-item">
     <div class="timeline-date">2024–2025</div>
     <div class="timeline-body"><strong>To sesonger med takarbeid.</strong> Engøyholmen Kystkultursenter legger ned et imponerende arbeid ute i Kvitsøyholmene, og stadig mer av taket dekkes med sutaksbord.</div>
   </div>
   <div class="timeline-item">
     <div class="timeline-date">Høsten 2025</div>
-    <div class="timeline-body"><strong>Sutaket fullføres.</strong> Et skue man ikke har sett på 100 år: en nybygd hummerpark med flott tretak etter gamle metoder. Den nyrestaurerte parken står av stormen Amy. Siste sutaksbord slås inn — med en stor takk til Ketil Thu, uten hvem restaureringen aldri hadde kommet i gang.</div>
+    <div class="timeline-body"><strong>Sutaket fullføres.</strong> Et skue man ikke har sett på 100 år: en nybygd hummerpark med flott tretak etter gamle metoder. Den nyrestaurerte parken står av stormen Amy. I november 2025 godkjennes reguleringsplanen. Siste sutaksbord slås inn — med en stor takk til Ketil Thu, uten hvem restaureringen aldri hadde kommet i gang.</div>
   </div>
   <div class="timeline-item">
     <div class="timeline-date">2026</div>
@@ -103,7 +115,19 @@ I 2026 dekkes sutaket med nye plater i tråd med de gamle engelske platene som b
 
 ## Innsatsen
 
-Restaureringen er et stort løft for et lite sted. Innsatsen kan beskrives i omfang, selv om den ikke lar seg oppsummere i ett tall:
+Restaureringen er et stort løft for et lite sted. Loggboken for prosjektet viser **5 242,5 timer** registrert arbeid fra 2021 til 2026 — fordelt på **1 227,5 timer egeninnsats (Egen)**, **3 934,5 timer EKKS** og **80,5 timer S&G**, slik timene er ført i loggboken. Det tyngste året var 2024, med 2 734 timer da taket ble restaurert seksjon for seksjon.
+
+| År | Egen | EKKS | S&G | Timer totalt |
+|---|---:|---:|---:|---:|
+| 2021 | 135 | – | – | 135 |
+| 2022 | 173 | 203 | 46 | 422 |
+| 2023 | 261,5 | 328 | 34,5 | 624 |
+| 2024 | 369 | 2 365 | – | 2 734 |
+| 2025 | 130 | 562 | – | 692 |
+| 2026 | 159 | 476,5 | – | 635,5 |
+| **Totalt** | **1 227,5** | **3 934,5** | **80,5** | **5 242,5** |
+
+Timer fra prosjektets loggbok, fordelt slik de er ført der (Egen, EKKS og S&G).
 
 - **Størrelsen:** Et tak på rundt 1.000 m² over et anlegg som er over 73 meter langt — lengre enn Stavanger domkirke — restaureres seksjon for seksjon, 8–10 meter om gangen.
 - **Fagfolkene:** Gjengen fra Engøyholmen Kystkultursenter har arbeidet ute i Kvitsøyholmene gjennom to sesonger og vel så det, i kulde og vind, med nennsom demontering av sperrer som faller fra hverandre når de tas ned.
@@ -122,6 +146,20 @@ Restaureringen er gjort mulig av støtte fra offentlige og private tilskuddsordn
 - **Riksantikvaren**
 - **Vestenfjeldske Bykreditts stiftelse**
 - **Stiftelsen UNI**
+
+Totalt er det tildelt **kr 4 087 667** til prosjektet fra 2021 til 2026, fordelt slik per år:
+
+| År | Tildelinger |
+|---|---:|
+| 2021 | kr 66 000 |
+| 2022 | kr 1 431 667 |
+| 2023 | kr 750 000 |
+| 2024 | kr 620 000 |
+| 2025 | kr 970 000 |
+| 2026 | kr 250 000 |
+| **Totalt** | **kr 4 087 667** |
+
+Tildelinger fra prosjektets loggbok. Av tildelingene i 2025 gikk kr 250 000 direkte til EKKS.
 
 {{< figure src="images/nyheter/2024-08-22-kulturminnefondet.jpg" alt="Bjellandparken, støttet av Kulturminnefondet" caption="Kulturminnefondet — vern gjennom aktiv bruk. Foto: Ole Meldahl" >}}
 
