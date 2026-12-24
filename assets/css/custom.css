@@ -16,3 +16,11 @@ article:has(#background-image) section.prose a {
   color: #fff !important;
   text-shadow: 0 1px 8px rgba(0,0,0,.55);
 }
+
+/* Restoration timeline (Restaureringsprosjektet) */
+.timeline { position: relative; margin: 1.5em 0 2em; padding-left: 1.6em; }
+.timeline::before { content: ""; position: absolute; left: .45em; top: .3em; bottom: .3em; width: 2px; background: currentColor; opacity: .25; }
+.timeline-item { position: relative; padding: 0 0 1.4em; }
+.timeline-item::before { content: ""; position: absolute; left: -1.6em; top: .35em; width: .9em; height: .9em; margin-left: .02em; border-radius: 50%; background: #0e7490; box-shadow: 0 0 0 3px rgba(14,116,144,.2); }
+.timeline-date { font-weight: 700; color: #0e7490; margin-bottom: .15em; }
+.timeline-body { line-height: 1.55; }

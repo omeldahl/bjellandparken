@@ -23,4 +23,4 @@ Restaureringen er støttet av:
 - Stiftelsen UNI
 - Vestenfjeldske
 
-Les hele historien under [Historie](/historie/), og følg arbeidet under [Nyheter](/nyheter/) og på [Facebook](https://www.facebook.com/Bjellandparken).
+Les om [Restaureringsprosjektet](/restaureringsprosjektet/) og hele historien under [Historie](/historie/), og følg arbeidet under [Nyheter](/nyheter/) og på [Facebook](https://www.facebook.com/Bjellandparken).

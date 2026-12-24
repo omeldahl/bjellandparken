@@ -11,6 +11,10 @@
   pageRef = "historie"
   weight = 25
 [[main]]
+  name = "Restaurering"
+  pageRef = "restaureringsprosjektet"
+  weight = 27
+[[main]]
   name = "Besøk"
   pageRef = "besok"
   weight = 30

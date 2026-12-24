@@ -64,7 +64,7 @@ I oktober 2021 var det åpenbart at Bjellandparken var i ferd med å falle helt 
 
 Siden 2024 har Engøyholmen Kystkultursenter restaurert parken seksjon for seksjon: taket tas ned og settes opp igjen etter gamle metoder, med gjenbruk av materialer der det er mulig. Høsten 2025 var sutaket fullført, og i 2026 dekkes det med nye plater i tråd med de gamle engelske platene som ble funnet under de nyere korrugerte aluminiumsplatene. Restaureringen er støttet av Rogaland Fylkeskommune og Kulturminnefondet, og parken skal vare de neste 120 årene — og vel så det.
 
-Les mer under [Nyheter](/nyheter/) og [Om Bjellandparken](/om/).
+Les mer under [Restaureringsprosjektet](/restaureringsprosjektet/), [Nyheter](/nyheter/) og [Om Bjellandparken](/om/).
 
 ## Tidslinje
 
