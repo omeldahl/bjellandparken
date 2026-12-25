@@ -140,11 +140,12 @@ Timer fra prosjektets loggbok, fordelt slik de er ført der (Egen, EKKS og S&G).
 
 Restaureringen er gjort mulig av støtte fra offentlige og private tilskuddsordninger. Prosjektet har støtte fra:
 
-- **Kulturarv i Rogaland fylkeskommune**
-- **Kulturminnefondet** — en tilskuddsordning for private eiere av kulturminner, med visjonen *vern gjennom aktiv bruk*. Det treffer Bjellandparken godt: også her er visjonen aktiv bruk, både over og under vann. Fondet ga et stort tilskudd allerede i 2022.
-- **Riksantikvaren**
-- **Vestenfjeldske Bykreditts stiftelse**
-- **Stiftelsen UNI**
+- **[Kulturarv i Rogaland fylkeskommune](https://www.rogfk.no/vare-tjenester/kulturminner-og-vern/radgivning-og-formidling/kontaktpersoner/)**
+- **[Kulturminnefondet](https://kulturminnefondet.no/)** — en tilskuddsordning for private eiere av kulturminner, med visjonen *vern gjennom aktiv bruk*. Det treffer Bjellandparken godt: også her er visjonen aktiv bruk, både over og under vann. Fondet ga et stort tilskudd allerede i 2022.
+- **[Riksantikvaren](https://www.riksantikvaren.no/)**
+- **[Vestenfjelske Bykreditts Stiftelse](https://data.brreg.no/enhetsregisteret/oppslag/enheter/960960653)**
+- **[Stiftelsen UNI](https://www.stiftelsen-uni.no/)**
+- **[Foldøyfondet](https://foldoyfondet.no/foldoyfondet/)**
 
 <!--
 Totalt er det tildelt **kr 4 087 667** til prosjektet fra 2021 til 2026, fordelt slik per år:
