@@ -5,7 +5,7 @@ description: "Fra akutt sikring ved årsskiftet 2021–22 til nytt sutak og nye 
 
 Bjellandparken fra 1902 var i ferd med å falle helt sammen. Restaureringen er derfor ikke bare et vedlikeholdsprosjekt, men en redningsaksjon for den eneste hummerparken på Kvitsøy som har beholdt hele sin originale overdekning — over 73 meter lang, rundt 1.000 m² stor, med plass til omtrent 35.000 hummer i driften.
 
-Prosjektet har gått i tydelige faser: først **akutt sikring** for å hindre sammenrasing, deretter dokumentasjon og forankring, og fra 2024 **antikvarisk restaurering seksjon for seksjon** av [Engøyholmen Kystkultursenter](https://www.engoyholmen.no/), med gjenbruk av materialer der det er mulig. Målet er at parken skal vare de neste 120 årene — og vel så det.
+Prosjektet har gått i flere faser: først **akutt sikring** for å hindre sammenrasing, deretter dokumentasjon og planlegging, og fra 2024 **antikvarisk restaurering seksjon for seksjon** av [Engøyholmen Kystkultursenter](https://www.engoyholmen.no/), med gjenbruk av materialer der det er mulig. Målet er at parken skal vare de neste 120 årene — og vel så det.
 
 {{< figure src="images/nyheter/2024-04-18.jpg" alt="Restaurering av taket på Bjellandparken seksjon for seksjon" caption="Restaurering seksjon for seksjon, april 2024. Første seksjon av taket er tatt ned, og materiale som kan brukes på nytt er lagret. Foto: Ole Meldahl" >}}
 
@@ -13,7 +13,7 @@ Prosjektet har gått i tydelige faser: først **akutt sikring** for å hindre sa
 
 I **oktober 2021** var det åpenbart at Bjellandparken var i ferd med å falle helt sammen. Sperrene hadde bruddskader, og parken ville med stor sannsynlighet ikke tåle enda en storm.
 
-Eieren og Engøyholmen Kystkultursenter iverksatte derfor akutte sikringstiltak ved **årsskiftet 2021–22**. Halvparten av sperreparene ble understøttet med søyler ned til bassengets bunn. Reparasjonene ble fullført like før en kraftig storm i **januar 2022** — og har med stor sannsynlighet reddet parken.
+Engøyholmen Kystkultursenter gjennomførte derfor akutte sikringstiltak ved **årsskiftet 2021–22**. Halvparten av sperreparene ble understøttet med søyler ned til bassengets bunn. Reparasjonene ble fullført like før en kraftig storm i **januar 2022** — og har med stor sannsynlighet reddet parken.
 
 Sikringen ga tid: tid til å dokumentere anlegget, samle støtte og planlegge en restaurering etter antikvariske prinsipper, i stedet for å måtte rive eller bygge nytt.
 
@@ -115,9 +115,9 @@ I 2026 dekkes sutaket med nye plater i tråd med de gamle engelske platene som b
 
 ## Innsatsen
 
-Restaureringen er et stort løft for et lite sted. Loggboken for prosjektet viser **5 242,5 timer** registrert arbeid fra 2021 til 2026 — fordelt på **1 227,5 timer egeninnsats (Egen)**, **3 934,5 timer EKKS** og **80,5 timer S&G**, slik timene er ført i loggboken. Det tyngste året var 2024, med 2 734 timer da taket ble restaurert seksjon for seksjon.
+Restaureringen er et stort løft for et lite sted. Loggboken for prosjektet viser **5 242,5 timer** registrert arbeid fra 2021 til 2026 — fordelt på **1 227,5 timer egeninnsats (Egen)**, **3 934,5 timer Engøyholmen** og **80,5 timer andre**, slik timene er ført i loggboken. Det tyngste året var 2024, med 2 734 timer da taket ble restaurert seksjon for seksjon.
 
-| År | Egen | EKKS | S&G | Timer totalt |
+| År | Egen | EKKS | Andre | Timer totalt |
 |---|---:|---:|---:|---:|
 | 2021 | 135 | – | – | 135 |
 | 2022 | 173 | 203 | 46 | 422 |
@@ -130,10 +130,9 @@ Restaureringen er et stort løft for et lite sted. Loggboken for prosjektet vise
 Timer fra prosjektets loggbok, fordelt slik de er ført der (Egen, EKKS og S&G).
 
 - **Størrelsen:** Et tak på rundt 1.000 m² over et anlegg som er over 73 meter langt — lengre enn Stavanger domkirke — restaureres seksjon for seksjon, 8–10 meter om gangen.
-- **Fagfolkene:** Gjengen fra Engøyholmen Kystkultursenter har arbeidet ute i Kvitsøyholmene gjennom to sesonger og vel så det, i kulde og vind, med nennsom demontering av sperrer som faller fra hverandre når de tas ned.
-- **Logistikken:** Materialer må ut sjøveien. Tusenvis av løpemeter sutaksbord ble levert med Kvitsøy Sjøtjenester AS sin skute *Rasmus* og kranet på plass uten kai, mellom bergnabber og gamle tak. Også i ferien til fagfolkene fortsatte rydding, graving og annet enkelt arbeid.
+- **Fagfolkene:** Gjengen fra Engøyholmen Kystkultursenter har arbeidet ute i Kvitsøyholmene gjennom fire sesonger og vel så det, i kulde og vind, med nennsom demontering av sperrer som faller fra hverandre når de tas ned.
+- **Logistikken:** Materialer må ut sjøveien. Tusenvis av løpemeter sutaksbord ble levert med Kvitsøy Sjøtjenester AS sin skute *Rasmus* og kranet på plass uten kai, mellom bergnabber og gamle tak. Store semser måtte bukseres på plass, under et ekstra høyt høyvann klarte man fløte en av de største stammene inn langs parken.
 - **Gjenbruken:** Alt treverk sorteres etter antikvariske prinsipper — til gjenoppbyggingen, til nytt liv andre steder, til brennverdi eller som avfall. Det krever mer tid enn å rive og bygge nytt, men bevarer parkens historie i materialene.
-- **Menneskene:** Uten Ketil Thu hadde restaureringen aldri kommet i gang — og sannsynligvis aldri blitt gjennomført. Fra første besøk på Engøyholmen til siste sutaksbord ble slått inn, har han støttet prosjektet med kunnskap, erfaring, pågangsmot og optimisme.
 
 {{< figure src="images/nyheter/2024-07-22.jpg" alt="Besøk i Bjellandparken midt i restaureringen" caption="Midt i restaureringen kan man se både det gamle, det nye og det midt imellom, juli 2024. Foto: Gina Wigestrand" >}}
 
@@ -147,6 +146,7 @@ Restaureringen er gjort mulig av støtte fra offentlige og private tilskuddsordn
 - **Vestenfjeldske Bykreditts stiftelse**
 - **Stiftelsen UNI**
 
+<!--
 Totalt er det tildelt **kr 4 087 667** til prosjektet fra 2021 til 2026, fordelt slik per år:
 
 | År | Tildelinger |
@@ -159,15 +159,16 @@ Totalt er det tildelt **kr 4 087 667** til prosjektet fra 2021 til 2026, fordelt
 | 2026 | kr 250 000 |
 | **Totalt** | **kr 4 087 667** |
 
-Tildelinger fra prosjektets loggbok. Av tildelingene i 2025 gikk kr 250 000 direkte til EKKS.
+Totalt budsjett er 
+-->
 
 {{< figure src="images/nyheter/2024-08-22-kulturminnefondet.jpg" alt="Bjellandparken, støttet av Kulturminnefondet" caption="Kulturminnefondet — vern gjennom aktiv bruk. Foto: Ole Meldahl" >}}
 
-Støtten har fulgt prosjektet fra den første sikringen og dokumentasjonen til takarbeidet. Uten den — og uten eierens og Engøyholmens egen innsats — hadde et anlegg av denne størrelsen, ute i skjærgården, neppe latt seg redde.
+Støtten har fulgt prosjektet fra den første sikringen og dokumentasjonen til takarbeidet. Uten den hadde et anlegg av denne størrelsen, ute i skjærgården, neppe latt seg redde.
 
 ## Videre
 
-Med nytt sutak og nye takplater skal Bjellandparken vare de neste 120 årene — og vel så det. Visjonen er aktiv bruk, både over og under vann, slik at parken igjen blir en levende del av kystkulturen på Kvitsøy.
+Med nytt sutak og nye takplater skal Bjellandparken vare de neste 120 årene — og mer. Visjonen er aktiv bruk, både over og under vann, slik at parken igjen blir en levende del av kystkulturen på Kvitsøy.
 
 Les mer under [Historie](/historie/), [Om Bjellandparken](/om/) og [Nyheter](/nyheter/), og følg arbeidet på [Facebook](https://www.facebook.com/Bjellandparken).
 
